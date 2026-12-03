@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "which-of-us" do
-  version "1.2.3"
-  sha256 "37fae3703e4310ad08e0ed686fcc7bbdc6b75bcb8e1eb163723355cff9095dcf"
+  version "1.3.0"
+  sha256 "421b6678e53a616b8136de81f1d2e03a88055eaba4a03bfa6e5eb947c97d053c"
 
   url "https://github.com/swchck/which-of-us/releases/download/v#{version}/kto-iz-nas-macos-arm64.dmg"
   name "Кто из нас"
